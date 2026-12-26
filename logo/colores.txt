@@ -1,0 +1,6 @@
+Colores Casa del Filtro (tomados del letrero y del logo pintado, ajustados para pantalla)
+Rojo      #D8232A
+Amarillo  #F8C41C
+Negro     #14161B
+Blanco    #FFFFFF
+Letra del logo y de la web: Saira (Google Fonts, uso libre)
