@@ -1,6 +1,6 @@
 # Casa del Filtro Las Fronteras
 
-Página web de Casa del Filtro Las Fronteras, Aviador Acevedo 1107, Villarrica.
+Página web de Casa del Filtro Las Fronteras, Aviador Acevedo 1145, Villarrica (frente a Lipigas).
 
 - `index.html`: la página completa (HTML, estilos y código del cotizador).
 - `img/`: imágenes que usa la página.
